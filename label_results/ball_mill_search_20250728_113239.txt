@@ -1,0 +1,3325 @@
+Ball Mill and Ball-Milling Search Results
+==================================================
+
+Document ID: 3c3838d9-c2f0-4aab-b9be-35a854974f0f
+Found in (14 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.general_information
+  - K_theoretical_modeling.simulation_procedure
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 71ffd227-8cc2-4ce9-8816-e3173da40584
+Found in (13 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 8a5f894f-c0c5-4c29-b1f2-08947ead186e
+Found in (13 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.simulation_procedure
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.overview
+  - K_characterization.control_study
+--------------------------------------------------
+
+Document ID: 1b435a11-9d69-4825-a01b-0322b842b8a9
+Found in (12 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.simulation_procedure
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 27f544c4-267a-4d1f-8695-f738f382ac6d
+Found in (12 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_theoretical_modeling.simulation_procedure
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 3b2c853c-9981-40a9-a070-92c5f2a4e5cb
+Found in (12 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.simulation_procedure
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.computation_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 1196180a-cff7-427e-8d5a-3927280a2e8b
+Found in (10 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_characterization.control_study
+--------------------------------------------------
+
+Document ID: 1f49846a-b931-44f8-a771-74cdb512e705
+Found in (10 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 4c6296ef-7f39-4a73-9b63-d3b966927902
+Found in (10 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_theoretical_modeling.computation_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: dabb4b81-d3e1-48c7-8a5e-abfad8402243
+Found in (10 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: f18d0955-9b19-4885-b4ae-55a5684b3032
+Found in (10 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 51f6eb4e-2cdc-4a3f-967d-237f5d301abe
+Found in (9 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 83ac9482-d15f-488f-ac3b-33e2334e6af0
+Found in (9 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 9fcde5be-67ea-41b2-b175-057d7746861f
+Found in (9 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: a52629db-eb64-413e-b432-b4c97eaeb9e7
+Found in (9 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: e2d9e96a-b3f9-45fa-bacc-5fcd5ab781c4
+Found in (9 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 0125f931-2ff1-4c09-bd27-205fe9fbb6c1
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 07dc9ed1-0a6f-4d3b-998a-6a4592330443
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 1c915cbb-8b90-406d-8abb-6f050774eb22
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 5ce4b4fe-1da6-4d94-b2fd-ab22ab08abfb
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 63630702-c2f5-4d78-88b8-c19e35c2bfee
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 79e1fbe1-8412-4e8d-8e7e-6d12cafa22c9
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.simulation_procedure
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: b55abb38-f8dd-4612-860f-c7038dda5ca7
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: e64b006c-aa7d-49be-8af3-4c3e180ffcd8
+Found in (8 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: 0286f675-3125-4271-8816-ba7bf920d46e
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 064ec415-cebf-4d54-9e9e-98ac87690d04
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+  - K_characterization.control_study
+--------------------------------------------------
+
+Document ID: 111e78f5-e0d0-4d7c-a3a2-ff77fb8a0b80
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 2ce829a8-2cc0-4bc8-bc24-f2608903d4d3
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: 31af0cb9-878d-4216-b2c2-42c473a58fe7
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 7d8e9497-b0be-418b-a54b-383218db432e
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+--------------------------------------------------
+
+Document ID: 93ef1a1f-94de-4e71-a3cc-cab951ed8b01
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: 9b50299a-ed60-4e9e-8ce2-c2d15de41489
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: aada2d10-4d80-4bcd-a5ec-76a9117990e2
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: b21fefa2-b1e2-4b5b-a6e7-8c6070bb7041
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: b627071b-1651-4280-98a4-8fa1a5426c8f
+Found in (7 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+  - K_characterization.control_study
+--------------------------------------------------
+
+Document ID: bbc0354d-e7e5-42ec-afa0-f44dce957508
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: e20cb373-43b7-4ee9-a078-e86795249afa
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.concluding_remarks
+  - K_theoretical_modeling.theoretical_basis
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.computation_results
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: eae4fc1b-5b43-419b-938d-9ac00459e459
+Found in (7 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 06ef909d-0cc8-499a-9837-488e2b49cffe
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 13422128-f9cd-4062-9c3d-ca48b10c11fc
+Found in (6 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 25ac821e-368b-4534-8949-473873bb2f6d
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+--------------------------------------------------
+
+Document ID: 2cffb463-a5f4-45cd-82f5-d9a07a1e7f19
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: 2fad8c62-613f-431a-86f6-8fa58029026e
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 4263e33c-2567-4a99-88ea-2ef95016dcef
+Found in (6 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 4c8beed7-b9cc-4d2e-945c-f379f9a9f2e6
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 59043666-9e45-4b69-97ce-a664a2628d8f
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 6db3f4bc-001e-4fb5-be69-afaa5534f76a
+Found in (6 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 76bbd56d-3be8-4e57-be21-028e1d160dc2
+Found in (6 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 942c0df4-ce42-4fa6-8dcd-018cd2a816b5
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.concluding_remarks
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: bbb6d174-f1d6-41dc-9cfc-5321803a47f6
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e2531d12-ce7e-48ff-a0b7-767c9ee14066
+Found in (6 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: efed0eb3-ff08-42b9-a97c-9f72cae145f3
+Found in (6 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 05e1d00e-8135-4a3f-a76b-776cc426348a
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 1e3fa8b3-912f-46cf-8418-f0652db554d7
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 3f8981b8-008a-4963-baf6-0ad1ba5c3bcf
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: 54c3a8de-4266-41ff-a647-22048ace33ef
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 577459a9-b4b0-4143-8d56-bd8d848f262e
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+--------------------------------------------------
+
+Document ID: 6002062d-d782-42e0-b3f9-14db31855729
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 66ecb115-290a-4a6f-8b82-e949d2f55f71
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 6c4289d7-8650-4c6a-84e8-aae8e00d8691
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.product
+--------------------------------------------------
+
+Document ID: 7b2ce2bd-e491-4d88-9fca-e500e1ee2a29
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 82fe4d91-58ae-4c39-ab5a-6f9fbfc20027
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_mechanism.mechanism_analysis
+  - K_mechanism.concluding_remarks
+  - K_theoretical_modeling.overview
+--------------------------------------------------
+
+Document ID: 88dbf7c3-a203-43d2-8bfc-ca5f0c88087b
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 98235d9d-77af-43cb-8625-bd3faf74f936
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 99cf817e-885c-44d0-93d3-5106234ffb3c
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 9b55fd10-3f57-4ac1-bf9c-13a0279c8278
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: b588034f-56e0-4fa1-83c3-85e2e51b5a6b
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ce7458cf-75e1-4f9f-9e6a-bd01141ee5ac
+Found in (5 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.concluding_remarks
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ce9f22e3-8a4b-4ac8-b88f-e6407052068b
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: e4d694ca-bf68-4434-9d98-46cccbb86780
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: e90cb79b-f937-4bed-9e7f-13ddc21a6a54
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.general_procedure
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: f4c9f5fb-ac2a-419e-b3c1-729e73a22de8
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f965444c-1cae-414a-b6b8-0f2a5c8168d8
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_characterization.concluding_remarks
+  - K_characterization.control_study
+--------------------------------------------------
+
+Document ID: fb42960e-742f-4d08-9dd2-5cd5f01e2abe
+Found in (5 locations):
+  - K_preparation.preparation_process
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.simulation_procedure
+  - K_preparation.concluding_remarks
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: fbca00f3-b1f1-448d-8784-c2105311fd95
+Found in (5 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+  - K_preparation.product
+--------------------------------------------------
+
+Document ID: 03ee61af-217f-45f7-a327-d0f0311f85f5
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0b95fe8c-8356-45c8-b5fc-358d70cf0710
+Found in (4 locations):
+  - K_preparation.product
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0e80de4c-30dc-4686-8529-fe4f5a1e62f3
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 167b4789-c6df-466c-926c-6ded18553504
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 30334543-0bfd-43ac-83c5-a64967c146bf
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3444423e-608c-444f-ab9d-34703dbbd749
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 34c1e5ea-4a4b-490d-aac0-39e646aeaae3
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 37f287c8-8baa-41bd-aaef-a09ddc42bc57
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3a8377a6-49c7-42c9-9a1c-3327f4ea870c
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3ae666b4-bf8a-4bc7-8455-3075ccde160c
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 44309c80-9945-43f5-8049-6aa525c3d5fd
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4b112a88-36d7-435e-a4eb-ac012d42afca
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4c32d8d5-890b-4d3a-9cfe-a156678628c5
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 50ae86dc-d819-4435-95a9-6b7839119d48
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 531a0c5e-5d80-490f-b8b6-0bdb160681e8
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 560b8d41-2c8e-49b4-9379-a10e297e234d
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_theoretical_modeling.theoretical_basis
+  - K_theoretical_modeling.method_software
+--------------------------------------------------
+
+Document ID: 5642eb3b-eba5-48aa-8e32-1011517222f1
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5da2b306-2d1a-48d7-9e4d-58051f80b3a0
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 602b4fa0-bef1-40a5-8ccd-e70cf2522fd0
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.method_software
+--------------------------------------------------
+
+Document ID: 65be9789-aae0-4f7e-8d65-108eb50c2b3c
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 67884766-b92f-4ad2-a7eb-4252d36c5e34
+Found in (4 locations):
+  - K_theoretical_modeling.computation_results
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 6a8185de-a5a3-4939-ae11-ef19678b3a46
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 76d40811-b285-403b-8084-f72a38adf71d
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 77327672-fd43-4241-9137-067beef0c8dd
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 7cc463c1-7df7-4622-a41f-e1738c8cf062
+Found in (4 locations):
+  - K_preparation.product
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 8043fbc7-d8ee-4051-9727-b332a5715677
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 84552814-dd6a-42b3-9a2e-bdafbf3882d5
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_characterization.concluding_remarks
+--------------------------------------------------
+
+Document ID: 85cf2f94-d422-4876-a610-2d0f59fbf1b1
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 8f87f36f-5a3b-4a29-9971-84165b845181
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 901e7724-039f-44bb-8950-4e7ac3f4ff09
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 90753705-b8ed-4dca-a65a-30aa0488eb99
+Found in (4 locations):
+  - K_theoretical_modeling.computation_results
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 9c88e838-1020-430b-b6f2-fa0b0e9ff34b
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 9ec329ba-8928-4449-8283-3bcc79d5b928
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a2663c38-a82b-4381-8618-da5593bc8f67
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ae03ce13-236c-4626-888d-51f4c733dd74
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: af3175c5-4d82-4498-8267-97ebf94c14cc
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_theoretical_modeling.method_software
+--------------------------------------------------
+
+Document ID: b4ad72c1-960d-4866-8c49-041b08192e8d
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: bcf06819-120b-4324-9202-f31ac2f44890
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: bcfb7a96-bb30-42ae-ab0f-baff1a8ca6af
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: c4e13e15-b335-4252-8fb4-8f5cacd9e75e
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: c6dac395-bf04-4200-b1af-f011ebad52a0
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: d54c43e8-9de9-43f8-a945-36cd60b96e64
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: dbd1f489-acca-4af0-a0ed-cb94bcd81d64
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: dc446e4e-23d6-4c63-a621-125522da71d0
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: dfc49cbe-4c0d-46f9-b837-4ea795ac9e0e
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e0130d29-1551-405d-8e59-1c385ed76f7e
+Found in (4 locations):
+  - K_preparation.preparation_process
+  - K_characterization.control_study
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e8bb26cc-3a43-4a05-83ae-3163c874bc5a
+Found in (4 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: efe3baad-3712-49d9-9414-748333f656ea
+Found in (4 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f0cf9244-cab2-439c-bfdd-7608a07d002d
+Found in (4 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f244ef3c-5ccf-4e57-9782-f348d5908410
+Found in (4 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f4af1f37-0fb3-425f-be18-e65a4bb3f686
+Found in (4 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.overview
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 043a5dae-4d4c-4116-9ea2-e98fe13d97ab
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 04454d39-db2c-44d1-97fb-8141f1e4a6fb
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0952d21d-3442-4dd1-bf21-5df62e79d762
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 09d4b583-592f-4ffb-b893-9b43499e104c
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0e4bb186-b376-4dc6-90d8-cd1e68567108
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 0fe27479-3f52-41e8-9c8d-bbac6ed9834e
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 15ff86fc-717b-4e02-a02f-050224047639
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 177f9d8b-e23e-4de7-9aa8-2eeb2c5a63d0
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 195a9fcd-9521-4a8e-89e5-f0d3889e23d5
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 1bce809c-31e3-4f4e-b85c-e0500a112c38
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 1d679b76-f6b6-4c79-bfc4-633f4e19081c
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 1f03769c-20c6-4d8a-8239-74951942830c
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 31a2c7d6-0f9c-4749-a309-09f60bf97d84
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3358b5ab-aefd-49ed-86a7-571d0d11ba7c
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 35f5710d-9195-4a78-9360-ea33edbaa3d4
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 36dc852d-a2c7-466f-95fe-b8cbd64c5f3a
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 37fcc40e-ff6f-4582-82bb-8bfd090124d4
+Found in (3 locations):
+  - K_preparation.product
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 426f6b82-e147-4668-ade5-9f30ae0b3c1e
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4307c8d5-69a0-4652-860f-b4d4e9db68ff
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4441f4d3-9dcc-4439-b89a-5ba07bf59caf
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 499fe1b5-78f9-4092-a84f-2c54d088618c
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 49dbacb4-e7dd-4a47-91fb-8665ce77a211
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 4a59c3b3-e56f-49f8-9310-c5ac936de181
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4ab93631-bd47-4baf-91c7-ab2138a0ac95
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 4b576489-66b2-4e12-9d84-a11184c35738
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5026f029-3086-411d-85f0-020bf4ed9c8f
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 514b72bf-7129-4c60-b4e2-949fc5e54b87
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 52d6d709-c958-44e4-90b7-06be7e93010d
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 53ed6697-bb20-45fe-a288-bfef6e61af41
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5887825c-0f36-4fff-83ac-5ef25c029055
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 58f9d3c9-9a76-4a40-a9c8-79017f719487
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5c3e9dd1-7e9e-413f-8c03-1aec22a62ca9
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 5d7be5c7-dede-4d85-acea-84f5fa4fd329
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 61841ab0-0b6d-4ffe-a845-98eb039a20e0
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 619fc85a-0656-4a48-bbe5-f852b9c9cd9a
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 61b2988d-dbad-4621-81b9-2e1933080e52
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 63a0a7df-f517-424c-96d3-d51a8a65e49c
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.simulation_procedure
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 67941e44-e04a-4981-a9d5-e68e8cf38b3b
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 690a4f8a-9e44-4d7f-b249-406294410c67
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 696ff6a1-c9b3-432c-99e2-7626a1ba881b
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 73bb6e3e-7d11-4e35-b74d-bd5fe9685267
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 742f7eb5-6bec-44fb-8596-88d513e899fe
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 7abe4a46-639f-434a-b5bd-51f08bf823d6
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 7c00cd7a-c9e6-4d42-a7a8-0d091ff58e28
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 89bbdae2-dccc-45fa-aa2a-0ced7f5cdf3f
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 8fd8bce8-c9e2-4c7c-a598-f930d41bd11d
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 9b7c3c71-8d7d-4f3c-8814-3aa56428a4fc
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 9fa5b04d-1b97-40f4-ac49-c20efcfb2d9c
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a1a9d3ea-3940-4a95-a2c3-053308c83253
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a4762fac-0b2d-432c-97fc-4f898af09524
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a47d9bb6-8c8a-40e9-b545-94eb3a6b275f
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: a68d48a4-ac80-4486-8701-c865331caa1d
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a7a46345-b671-4ee7-a4f9-63543d0b9b8e
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a9eaf4fb-328a-4125-bed0-fc4a42443f58
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ac118042-2536-43dc-b177-4ce936dbccb4
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ad5f2728-e8f6-4127-b7b2-1917a8fedb28
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: af448cf8-5e3e-4c27-9017-98f874d14fb4
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: b0c1cca4-732b-4163-a7f3-2734237583a3
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: b0c73e25-c75d-4f52-bacd-d7cb0a4b45c6
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: b8bd27b5-075a-4e9e-9563-84815b926d86
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: ba7678d1-0c2c-4554-a0bd-30ddd74fdc55
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: bdf51eb4-7f47-4af2-9505-4fd550926a57
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: bef161c7-2760-422f-b99f-ce99eab29c7c
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: c185feb3-ea43-41f4-8f4e-3c3a8c927da5
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: c6801f7c-500c-4936-9dba-dec6db367c4b
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: d1be8cfd-fba6-446d-9a98-e99007c8c27b
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: d9a20c80-c9ae-4b6e-9921-95e5ed7f1a8d
+Found in (3 locations):
+  - K_preparation.product
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: db6117cc-213a-4cf2-870e-37325b10e2fa
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: dd0f54db-ee3f-4c0f-a289-d70eb5bd9346
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e07024a2-5960-4355-82ec-18ae7115e6f6
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e1a7f05e-bde7-40c9-ac19-4d6c754837d3
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e26d4ff4-7973-4681-9b79-bb9deb44ffd7
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e4659069-ff5e-40e5-ba5b-a877ef1a1347
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: e501be6b-13d0-4c80-ae37-a51acbf07aac
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e6d0a6c9-bcd6-4aa4-bf14-877abe32bf6b
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f1bc44d5-fc9d-4627-8bde-45942cc115b7
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f1da5cb7-5d05-43b4-8e81-9878253d5c04
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: f51a8b87-501e-4fb1-93dd-6f6427b8ab1a
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f8711631-e804-4dc5-9383-b3dc042142ae
+Found in (3 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f99414de-9782-4d7a-91ac-358177c9d307
+Found in (3 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f9bc6691-8ff8-410c-9b0d-94351efb252c
+Found in (3 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fbdd5c35-1d43-4258-94c6-4d29751c1436
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fdeccc7a-f8dd-47d3-885e-15898c440549
+Found in (3 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fe0ae04e-91e8-414e-9522-fbccddd0cb5d
+Found in (3 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 006343d6-a049-4f04-92a4-5cad59d1eee2
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 01a4c125-4c95-4135-b813-1655359d4340
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 07b5aff4-c17a-4bf1-b68b-bbe210332b90
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 09da8744-eea1-4de6-8413-05e0e354f6c4
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 0b6c43f2-c9a1-405e-aa49-feeb6b0eb9bf
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0d0eae18-0d07-43f4-8f22-06921e6f98e4
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0d4de879-9417-41e2-bfc5-0ec1535a081f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0df674b9-52c4-4409-9843-bec913e092fc
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 0e098e99-0655-475b-96ee-41eff03d5543
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 0f75fff2-70df-40d1-9620-8c25d8661a1f
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 11d66767-d623-46e8-9646-fde33fecd787
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 13f4edb8-fd4a-40ff-b2bb-673bba779072
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 14c4fa4f-887d-4342-b101-0322ead97a12
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 14d90745-aa04-43dd-96e2-980f07a47f26
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 16bbc943-f423-4e5f-8512-f66ef4e73c01
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 175eaf8f-0715-403e-93e2-08cd7aaa3f48
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 1a31cfe1-4b42-4cf2-919b-f01e08c3c66d
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 1a5d8338-0c8d-4b26-b4ae-825cff01a90e
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 1e769fbe-1e75-44f1-856e-02434bb72c10
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 229a8f6a-0bb1-4644-b319-2e504f0441c2
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 24bf986a-ddea-4b84-919d-3ad960c2fdd5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 2966aa94-8921-47a7-bd12-3c59a1836fd6
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 29c6abf6-4e64-4b7e-90c6-878790f548f7
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2b7706e4-dd38-4037-bd73-786022889841
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 2bcdce32-4988-487a-b5c8-eb96449418e5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3406bb14-992c-477f-8a17-eb3689abb779
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 34421983-3ee7-4372-bca9-f82f9d4a798a
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 366bc9e8-46ac-4baf-8eb7-cef75c0da170
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 36f905ac-9745-4f90-bbc0-4f7a660535c5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 381c1601-46cc-4902-ac68-05daa36a8a66
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 38956b3a-9779-4f61-a65e-77772358d8b5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3a6d00eb-168e-4a04-b507-001497572de0
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 3c0778bd-b583-4594-852b-2d8105d4cfd1
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3cb15d51-fcb9-4865-a3cf-d5ae47cfb354
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 3dd64166-a1a2-4984-ab7f-282a27d20138
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 3e31f5d7-81ca-41d6-b495-f4de91cf87c0
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 3e95e435-e872-4d90-82ab-c4228538c8ea
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 3fcc2b07-78a6-4b77-808f-c46a5cecb954
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 40a80817-52bf-45e0-8568-0ecd24e2b50c
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 418acaf4-d8ee-4699-b1d0-f3fa037a7d03
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 426ae5df-cf53-4096-b43a-dc4a48e751cf
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 42adbbae-5f29-4cbe-9514-dd8e23b01dce
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 4448a3f9-2524-47f7-aabf-6ccf3768568b
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 44a6b3d7-ae52-4f70-afa1-55ac74307ea0
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 46209b2f-88bf-4cb0-9e5b-cf9f773751e3
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5005561a-335f-4e3c-b0e6-c4dad573d6a9
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 56d9596c-008f-4e96-aa20-33d8bb8a1daa
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 5a7a3847-e10d-4783-85ec-1e858c3ad1a9
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 5ab25f19-f465-4bd2-af41-0b2416e4b25f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_theoretical_modeling.simulation_procedure
+--------------------------------------------------
+
+Document ID: 61469bc9-3f5b-4d9a-a062-b99073795af2
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 61d3221e-dbaf-4aaa-88a8-791c8d7f487e
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 631b7fc7-34e6-47b9-8cd3-5ea48aed0a1e
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 64729f0c-c21d-4b84-9f56-d7dac3662f23
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 661e4dfb-435b-4b5f-85ce-89e9de5410b7
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 6c2a2d7f-c251-442c-b669-b444e79d273f
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 6eff6ebb-6ed8-4395-9edb-4011409495f7
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7198c585-e713-43d2-8276-839e1e571faa
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 719b7159-4066-49b0-ac2c-5faf86a658fa
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 71fffe13-4c8f-4d36-9fec-58a57c40ed6e
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 74b5cc0a-9490-4b6d-b691-80a10c4ae660
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 758e6f75-497e-482d-afd4-f6ce5804559d
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: 78a90c90-8c2e-4e0e-a866-3088eeb50a00
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7aafa60b-127d-4a87-88b6-d73299167553
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 7e1de18c-dfe1-422b-803f-0512458dc169
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 7f3b9c4b-7cf7-4ba5-af1d-2d3c71d94137
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7f54f43b-254f-47d2-afaa-bb1dad9460f3
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7f7b0cd1-47bd-4714-ad38-a05b93df20db
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 801aa290-648c-4440-b7a3-fca77316bbe7
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 84aeff78-feab-4590-91db-4abfdf75f2b8
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8d9e634a-003e-427b-a6c9-493ca85aea89
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 921fefb6-27b0-4fb3-ab0d-343b601f3c5f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 97f77aa6-2713-473b-b768-e88e09977f23
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 98819f4f-5137-4125-949b-3c0265e2831d
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 9a286f3b-b810-4bd3-b95e-883b34f53380
+Found in (2 locations):
+  - K_preparation.product
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 9a3d4a73-a687-4600-922e-c7b1b16b22cc
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_mechanism.mechanism_analysis
+--------------------------------------------------
+
+Document ID: 9b703c24-52ae-4424-b095-8a8701dddf2f
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 9bf0b4c9-5ebe-4f80-8906-077ab55e9601
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a1078867-4c8e-44b6-9119-c60b0feaad19
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a16895ef-1de3-48c7-96ac-79b1eb2e3794
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_mechanism.concluding_remarks
+--------------------------------------------------
+
+Document ID: a64337ce-6b23-40c8-82ea-a20185a43f33
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: a65bfd0a-1fa2-4392-ba71-44e6e6339d85
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: a68b20d9-06bb-451b-8065-980b549aca3b
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b23bd4ff-cb07-4cce-8850-1d0df902d2d4
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: b475eaa2-4f81-4cb1-99a5-719799778cd6
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: b530a516-ae41-4e11-a68f-73014afe1acd
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b5773b94-8274-4ec6-80a4-abba1b8fcde5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: b862643f-6b04-4f3f-a06e-52b33a8cd080
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b8f0ebd7-e870-457f-bfa1-51c372b4b9c5
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ba5c41cb-dec5-44f0-8c6c-f7b91c338527
+Found in (2 locations):
+  - K_mechanism.mechanism_analysis
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: bbf4004f-7b1d-4afa-9514-0062f01a4074
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: bcad4c08-7fbf-4eea-9c38-317be811973f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: be36f047-9f73-4876-8529-0c59de8cb8ad
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: be4bdd75-d910-415b-85a0-e892314ce767
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: c725c5ea-2fb8-4cf8-96ff-3fa41869b171
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: ca8239d5-07b5-4348-a50a-3ae49518e507
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: caed90a2-46f4-497f-82dc-1476af2c6421
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: cf1cf665-c6da-4c52-a25b-da92a38b16da
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: cfffccf6-368c-4be3-a044-5fd760d908a6
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: d1831aa6-2f6f-4409-a27c-a0b29bf60ab4
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: d6257ed9-b000-460e-b08d-bfbc4d0c2ad2
+Found in (2 locations):
+  - K_theoretical_modeling.method_software
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d6de8e33-215f-460f-9ff5-0c66cc25844c
+Found in (2 locations):
+  - K_mechanism.comparative_study
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: dd0df945-bcd7-4014-9e4b-65e489d792f4
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: df2026c3-bd83-4ce6-abab-2c38986470d0
+Found in (2 locations):
+  - K_preparation.product
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: df4353d5-d5a9-4304-8d98-666c7fd1ac37
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e29db972-8b9c-4c5d-a0ac-76dd8f8ed0b1
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e32fe1eb-b959-4b59-b668-e4acafa0a07e
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: e46db305-2ae1-440d-8659-918d7106ea40
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: e4fed53a-06ed-4fff-8c76-c17a116cfd77
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: e88fc712-7871-42ad-a3ba-4d636c57d93c
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.concluding_remarks
+--------------------------------------------------
+
+Document ID: eaf3f519-1bb5-4e54-88bd-0361d1474dd0
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ec7f95fc-cf5d-493d-96c4-e4bde81ac06f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ee1f98e4-f383-42c8-a0f2-548fd599eff9
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: ef8aad53-a9ce-49a8-99df-0a07c6c6c6a7
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: f25836dc-692d-478c-bcfb-8d952e3eaaca
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f3e7dc5c-d807-4e9e-a945-4186edd3412c
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f7247818-7e91-41ed-862f-bfdde4a048c2
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: f9ceb549-dd3e-44ae-9de2-25ed9bd8abea
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fbc36377-1ea4-4fb8-913a-4a68ee03b328
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fc7d07b1-b358-49bd-b2b7-71d3a1d84c3f
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: fd838a41-bb18-4ad0-8dc9-5009cacd0df8
+Found in (2 locations):
+  - K_preparation.preparation_process
+  - K_preparation.general_procedure
+--------------------------------------------------
+
+Document ID: 063a4303-604e-4d6f-a131-883d95878368
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 079e66af-d3f7-4571-b40b-a7d3344f04ac
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 084602ce-d1c0-4c2a-8ab3-2f227a26ca99
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 0af6ba7c-754b-4bee-b1f9-35b3be7c0a61
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 100b80cc-219b-420e-a2ab-edfa3799716e
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 114eb711-2c41-4555-9de7-df93712d5f6f
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 11557acb-8b57-4583-b7d8-70f83b888efe
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 138be3ed-c2b4-4079-b7ab-72d21cfad676
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 15bf98a0-20fe-41f5-89dd-594a0948372d
+Found in (1 locations):
+  - K_theoretical_modeling.computation_results
+--------------------------------------------------
+
+Document ID: 17170de5-2d07-453e-85eb-6163bb3da457
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 17a11600-12aa-4326-87ff-2c8e71d098a7
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 196f7c33-054e-452f-b9ca-171a4db6ec08
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 1ded79ea-6c8c-4726-848c-f24de5f86040
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 1dfacf7c-285d-4c41-ba00-a25dac39a860
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 1e70ffee-bfc7-4122-b83a-23b08abf8081
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 204cfea4-eb1c-475d-b94c-2cb3fb2c8cd1
+Found in (1 locations):
+  - K_mechanism.mechanism_analysis
+--------------------------------------------------
+
+Document ID: 220c60e5-c235-4788-8812-0e2c904f6787
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2364f59a-27f1-4a7c-9dcf-2a8ed0bb03ac
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 23a22a04-b4b2-440f-91a6-998269f993c1
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 25148f65-0b1b-4dc4-be11-d5e567f358a4
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 27077482-8b6b-46c3-99f9-8394264e758a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 281575fc-4631-47fa-ad4f-b23091656a16
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2986c30b-8ab8-467a-a1af-21042c2c3274
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 29e25b49-6b5b-41be-a1d1-50dd1e89704c
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2b36a3d1-ac52-4cad-bf65-9f936502fc11
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2ce0150a-1898-4c52-a642-d9bf9216ca02
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2d8d1715-08d1-4b05-8e3a-e86fa8e08926
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2da136cc-ecf7-41a8-9882-c44c0bb1e804
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 2dcf4ded-923c-44c4-842b-899500e558e4
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 2eb1e077-9f11-4903-b614-bddc8eab0576
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 2fc294d1-ed66-4121-b04e-82074fb7de4f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 32fa10c5-77f7-4350-9974-2962b3875ef7
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 3330a412-8b8d-4d19-b04d-6085a8756a4f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 34fddb94-2f63-4778-becd-3d0b7dc37b9a
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 35af488e-b2c0-42d7-9ac2-8ff0fc24a28d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 37b520a2-4ded-4be0-a97c-b9d893afc180
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 38ff97ba-21ff-4f09-896b-ab570dbafbcd
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 3908489a-62b3-44d1-ad29-a76ed57e909a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 3e337f13-b039-478b-9d1c-83021f14388a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 3eaf2d61-b668-443a-aee7-1a3b276077f9
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 3f29da61-956d-4581-87fe-d847f18778d3
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 42f2462a-3518-4172-9af8-920fd8dbf159
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 439409c3-e8ae-43ac-a468-be22323a4c76
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 45cbc90d-456d-4d41-85c3-841a3795724d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 470bf2f5-c522-4463-a72d-fd5c1b43dc0e
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4725f2d5-6613-4266-99ce-9e70618c97d7
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 4853b501-3c8e-49a9-9659-6a44fa430b60
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 49ac1056-fc30-4417-a5dd-ad9c9d5c7e1a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4a7b6b47-4325-4658-9eca-c852c39882d8
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4ab690ce-13a9-4f08-aff6-e9228a24b0d2
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4baa5d3c-3fbc-48b7-8764-ab8011aabde2
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4bcbd8af-7eb6-4a6e-8690-eba2e8968d45
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4c6ce897-19af-4dd9-b421-716a128b7c28
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4ed7a1d1-2147-4752-86a1-ad8a99919b6e
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4f6e0700-0951-4b45-84a6-f36bcabcfc6a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 4fc9eaf3-c18f-4660-815a-1d21a58823a5
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 525fc696-14f2-42bf-810f-f83f51c1a15c
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 56f8fcb4-1f2d-4a16-99e0-0cd4894f5d7d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 573082af-068a-4de7-aaf7-d2549af10b02
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 57857415-b036-4b2d-b8ca-2b36d528bb7b
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 587b83e3-7ec4-42f6-9b92-a325ff721a06
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 596e5aa9-814e-4b61-a15b-341df35ec3b5
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 59a9fdd8-37ac-4472-ad44-4c9f7e655871
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 59f1f6cb-d537-4461-a346-0ff5d1aa5868
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 5a60d480-6141-4a2d-afe4-ca4a5a302bf3
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 5c889bdf-4383-4944-913d-1024084bf815
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 5e7a276f-88de-453f-9b97-d5ed6b8c38bd
+Found in (1 locations):
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: 609afdc2-5ab4-4d0f-b7ec-ff3673c5688a
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 60dbc034-8c15-4d1f-904c-24841334c818
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 60e90e3d-16ff-43a1-8541-484ba37881b5
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 612df7ff-eb2d-472e-83cd-73b2b48ba237
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 618d38f5-9c91-4fa2-b4d0-407f72d9c884
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 63819993-3378-4c28-b0ff-496f142a9b36
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 639d425c-534a-4006-a964-e03cbde364d9
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 63effbaf-5727-4eaf-b7d7-0a44798bf949
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 643c82a0-850d-430b-a720-beb429d194ef
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 6595d562-4cf0-4f63-aea5-5bb0fdfb345b
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 675394e8-4ba6-4015-a0ca-97d58a31fc13
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 67bf2d58-e382-43fe-be0a-8c25ba0db708
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 6debd896-cca1-4097-9acd-55a554ad37a5
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 7151ca54-1ba7-4340-a9bc-22f5504be657
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 72a8ff15-fdef-4e11-b1ee-0eb10753e04e
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 75aea649-c646-4a19-bd8a-a5313040d249
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7627061b-8516-4af3-b99b-0a34aa1aa200
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 79949c1e-fbec-4a36-8998-22b3356c8f8d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7bee9888-fc50-4918-9e83-0e36f6139c89
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 7d49b977-ff1b-45d1-9dc6-fb2ee7734649
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 7e04a29c-1674-4df2-8688-43f336272aa3
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 80746251-9e9c-4305-b31f-22adff8d13be
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8127b7cc-93c3-451b-b668-1bb8d531193f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 832aa2a6-73cf-4620-bbe2-5469e3c84298
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 854f4ce5-36af-434a-a93b-689e276f8d42
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8a3c362a-02c1-4d26-badd-33022067793d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8a76d3dd-dbaf-445d-b834-61d438c127f9
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 8c932f60-2b6f-4379-87bb-1b9c4ce742ea
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8d82bf8c-4aa9-4386-980e-c88f71f52395
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 8f36a97b-20bd-4ad1-b049-6a73cbf7d905
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 90f34ef2-93e5-4087-8de9-c66cb67ee5b7
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 91ba51fd-f0ac-4e6c-a2fc-cc2f6fc8a58d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 93c41590-ab6f-4af0-8ff8-91ad7e574fc4
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 98749d7c-7de4-44b4-bbfc-108931435799
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 99177f6b-67e3-4d3f-9a00-5b13571c249b
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 99dd4cc1-fc63-43fc-9fc8-5a8dae50d73a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: 9bf40db5-89ff-4867-bc0c-1d45f2ef2213
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: 9efa4518-323d-48b9-bf16-fff8c7b2a47d
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: a4f47cae-9dda-42cc-a787-468bb721e215
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: a61ff18a-e3f2-4606-aed1-c872198aed9a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: a9421405-01c7-4cd5-a39f-dbf31090285e
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: a9ac9880-1690-42df-95fc-fc9447bda8c1
+Found in (1 locations):
+  - K_mechanism.mechanism_analysis
+--------------------------------------------------
+
+Document ID: abb197b7-f44a-4c09-9cc2-0720f94154c3
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: ad4d9b47-65c1-4bcf-96e2-8cf70a26dc0e
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: ade3e221-2bf6-4754-b781-dd18ed1ee7ef
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: ae23608d-5c7a-48a6-a158-5609a26d5305
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: af9f82dc-8005-4bce-96b4-b6f2480ad043
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b03c83ce-4d83-4095-97c1-116d3948d10f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b1c71d09-7b20-4a94-a225-b31dff113276
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b44f7d22-a933-488a-8d4e-0b4a4108fb03
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: b4797077-d2c2-4291-afcb-389400a426ed
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: b6d58a0d-a085-458c-8a84-2c0198dbf74b
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: baedd1e8-4ab9-4480-8515-6d54afa6550f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: bcf86a87-63d0-41ba-a87a-9a55985ccdab
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: c488aad9-e210-4a0b-9a75-5654a1c4b469
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: c812ce59-b6ba-4e3f-aa8f-390128c96844
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: c9a0c8e6-88c1-4767-9e8f-34b531aab665
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: caa0549b-93ef-40e7-90c0-f04fd767b3fa
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: cc65a7bb-12a6-445c-b825-e05a5bffa9ee
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: ce693234-7f5d-4b07-9da5-d7d927eaf667
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d04a7549-b91c-453f-8f1a-38f327eb26a4
+Found in (1 locations):
+  - K_characterization.characterization_results
+--------------------------------------------------
+
+Document ID: d1ab754d-009d-46b8-b4b4-b2cc36e799fb
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d24e724b-98d3-4435-a537-df43c7d8039f
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d2da6a03-5cf6-47df-9bde-5d3610ed2236
+Found in (1 locations):
+  - K_theoretical_modeling.method_software
+--------------------------------------------------
+
+Document ID: d3213ebb-a94a-46e3-8428-e32ed2b8d2b9
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d7cf5693-feec-4031-85d7-9298203b3d03
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: d898ab36-3d65-4fec-8b0e-1ed0b0e03359
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: d98df531-93da-4d4f-8693-97a8bdbc49fb
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: dc64ab0e-21f3-4e62-bb7d-4cf51557dbd3
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: de6f531f-d3ca-4f4e-a0ad-c5d130205837
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: deae604c-998b-4098-97da-259d0be0fc34
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: e0486e53-16a0-4d82-a194-cbd2b7aa61d4
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: e264a5e0-67b5-4d5a-ab87-a3c471788577
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: e35da399-7f09-4542-8088-7b5de61b6275
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: e41189f9-0713-4683-9418-52119ba06733
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: e62d24aa-ebf3-48cd-84a1-37786f8cc917
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: e63905f8-d293-43de-ade6-b7caaf148f74
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: e9a9949c-22c8-42dd-ab99-b14fb6659d82
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: ecd0b1b1-92d0-46e8-889e-7e6058b4c42e
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: edfbd985-55a7-418b-9556-f37e93a0ad05
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: f1a5689c-6747-41e3-a2c6-55e882dd3e40
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: f251c93b-6053-4756-a07b-233b4a0fb862
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: f62e7e9b-2b59-4dbe-a7cd-61b74075e69a
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: f6cc2a1f-aaeb-4e0d-b6e4-4d7fab3de751
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: fadc6e44-b22c-4d5f-9942-33729063d8fa
+Found in (1 locations):
+  - K_preparation.preparation_process
+--------------------------------------------------
+
+Document ID: fbf2348b-b1e3-4279-b0f3-cc6422ac5fd4
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: fde776f3-db44-4a91-a34c-d9692e894efd
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------
+
+Document ID: fed9dd93-a2dd-4835-aa69-79e6d1b21724
+Found in (1 locations):
+  - K_mechanism.comparative_study
+--------------------------------------------------

@@ -1,0 +1,179 @@
+Epoch: 1
+Iteration: 4
+Timestamp: 20250801_163710
+Generation Type: Literature-based
+
+Generated Content:
+This guide provides a comprehensive analysis of ball-milling parameters for boron nitride nanosheets (BNNS), detailing their influence on morphology, lateral size, thickness, and surface functionalization. It also offers experimental guidance to achieve targeted BNNS properties based on the provided literature.
+
+---
+
+# A Comprehensive Guide to Ball-Milling Boron Nitride Nanosheets (BNNS)
+
+## 1. Introduction to Ball Milling for Boron Nitride Nanosheets (BNNS)
+
+### 1.1 Fundamental Principles of Ball Milling for BNNS
+
+**Chemical Principles:**
+Ball milling is a high-energy mechanical attrition process that applies intense impacts, shear forces, and friction. For layered materials like hexagonal boron nitride (h-BN), this mechanical energy is precisely directed to overcome the weak van der Waals forces between layers, leading to efficient exfoliation into thinner, few-layer nanosheets. Beyond mere mechanical delamination, the intense mechanical stress activates the material's surface, generating fresh, highly energetic sites, defects (e.g., vacancies, dislocations), and dangling bonds, particularly at the edges. These activated sites are highly reactive, serving as crucial platforms for chemical reactions through mechanochemistry, enabling simultaneous exfoliation and functionalization. This combination offers an efficient, scalable, and often solvent-free or low-solvent pathway for producing BNNS with tailored properties.
+
+**Concrete Experience:**
+The literature consistently demonstrates ball milling's efficacy in producing and modifying BN materials. Planetary ball milling, known for its high-energy impacts and shear, is frequently employed [Lit. #1 (previous), Lit. #2 (previous), Lit. #4 (new)]. Other configurations like vibrational ball milling [Lit. #4 (previous)] and shaker ball milling [Lit. #3 (previous), Lit. #1 (new)] also induce significant mechanical breakdown. These processes consistently lead to h-BN exfoliation, reduction in crystallite sizes, and induction of defects [Lit. #4 (previous), Lit. #1 (new)]. Ball milling can also induce solid-state amorphization or aid in precursor preparation for subsequent synthesis [Lit. #3 (previous), Lit. #5 (new)].
+
+### 1.2 Advantages and Mechanisms in BNNS Production
+
+**Chemical Principles:**
+A principal advantage of ball milling for BNNS production is its capability for simultaneous top-down exfoliation and in-situ surface activation and functionalization. The mechanical breaking of van der Waals forces in h-BN facilitates efficient layer separation. The generated defects and reactive surfaces provide abundant sites for chemical grafting or adsorption of functional groups from process control agents (PCAs) or other additives. This integrated mechanochemical approach offers superior efficiency, often with reduced processing steps and a lower environmental footprint compared to traditional multi-step chemical or thermal methods. The choice of milling apparatus influences the specific force distribution (impact vs. shear dominance), affecting exfoliation efficiency, defect generation, and subsequent functionalization.
+
+**Concrete Experience:**
+The synergistic effect of mechanical milling with chemical agents is a hallmark of this technique for BNNS.
+*   The "β-cyclodextrin-assisted ball milling" process exemplifies a "one-step environmentally friendly exfoliation and functionalization" [Lit. #2 (previous)]. β-cyclodextrin aids exfoliation while simultaneously grafting hydroxyl groups onto the BNNS surface, improving dispersibility.
+*   Boric acid acts as both a lubricant to minimize excessive mechanical damage and a functionalizing agent, enabling "simultaneous exfoliation and functionalization" of BNNS with high yield [Lit. #5 (previous)].
+*   Sucrose-assisted ball milling not only exfoliates BN but also introduces hydroxyl (-OH) and N-H groups onto the BN surface, enhancing compatibility with polymer matrices [Lit. #1 (previous)].
+*   Methyltriethoxysilane successfully silylates BN nanoplates during milling, introducing oligomeric silsesquioxane groups [Lit. #4 (previous)].
+*   KH550 (a silane coupling agent) can be used for in-situ modification during ball milling to graft silane groups, significantly improving exfoliation yield and dispersion [Lit. #2 (new)].
+*   Xylose-assisted ball milling introduces hydroxyl and amino functional groups, making BNNS hydrophilic [Lit. #3 (new)].
+*   Urea functionalization via ball milling introduces amino and hydroxyl groups after thermal annealing, enhancing catalytic activity [Lit. #4 (new)].
+These cases underscore the efficiency of ball milling in not just producing BNNS but also precisely tailoring their surface chemistry for enhanced properties and diverse applications.
+
+## 2. Influential Parameters in BNNS Ball Milling
+
+### 2.1 Milling Duration
+
+**Chemical Principles:**
+Milling duration directly dictates the total mechanical energy imparted to the material. Extended milling generally increases exfoliation, progressively reducing BNNS thickness and often leading to smaller lateral dimensions due to fragmentation. Longer durations also enhance defect generation and surface activation, promoting greater functionalization by providing more time for mechanochemical reactions with PCAs. However, excessive milling can lead to over-exfoliation, significant fragmentation, increased amorphization, and potential structural damage or contamination from milling media. Optimizing duration is crucial to balance exfoliation and functionalization with maintaining structural integrity and desired morphology/size.
+
+**Concrete Experience:**
+*   **Exfoliation, Functionalization, and Defect Generation:**
+    *   A 10-hour milling duration with β-cyclodextrin achieved a substantial yield (60%) of hydroxyl-functionalized BNNS [Lit. #2 (previous)].
+    *   A significantly longer duration of 48 hours with boric acid resulted in an even higher yield (~89 wt.%) of functionalized BNNS with "large lateral sizes" [Lit. #5 (previous)]. This shows that longer milling times, especially with effective PCAs, can be beneficial for high yield and controlled lateral dimensions.
+    *   For defect functionalization using octadecylamine (applied post-milling), ball milling h-BN for 60 minutes led to a significantly higher degree of defect introduction and subsequent functionalization (40% solubilization) compared to 10 minutes (15% solubilization) [Lit. #1 (new)].
+    *   KH550 modification and exfoliation achieved a 73.3% nanosheet yield after 8 hours of milling [Lit. #2 (new)].
+    *   Urea functionalization was explored across 3, 6, 12, and 15 hours of milling, influencing the extent of amino and hydroxyl functional group introduction [Lit. #4 (new)].
+    *   Xylose-assisted ball milling for 2 hours effectively produced hydrophilic BNNS [Lit. #3 (new)].
+*   **Structural Modification and Particle Size:** For inducing defects and reducing crystallite size, a shorter 2.5-hour milling duration was found sufficient [Lit. #4 (previous)]. These varying durations highlight the importance of optimization specific to the desired BNNS characteristics.
+
+### 2.2 Rotational Speed / Vibrational Frequency
+
+**Chemical Principles:**
+The rotational speed (in planetary mills) or vibrational frequency (in shaker/vibrational mills) directly dictates the kinetic energy of the milling balls and, consequently, the frequency and intensity of their impacts and shear interactions. Higher speeds/frequencies lead to more energetic collisions, accelerating exfoliation and enhancing surface activation by creating more defects. This increased energy input can significantly improve the efficiency of both mechanical exfoliation and mechanochemical functionalization. However, excessively high speeds can lead to unwanted temperature increases, severe material degradation (e.g., excessive fragmentation or amorphization), or increased milling media wear and contamination.
+
+**Concrete Experience:**
+*   **Planetary Ball Milling:**
+    *   A rotation speed of 600 rpm for 10 hours effectively exfoliated h-BN and functionalized it with hydroxyl groups [Lit. #2 (previous)].
+    *   In contrast, a lower rotation speed of 200 rpm, but for a much longer duration (48 hours), successfully produced high-yield (~89%) and "large lateral size" functionalized BNNS using boric acid [Lit. #5 (previous)]. This demonstrates a trade-off: lower speed can be compensated by extended processing time, potentially allowing for better control over lateral dimensions by reducing the intensity of individual impacts.
+    *   For KH550 modification, 500 rpm for 8 hours was effective [Lit. #2 (new)].
+    *   Urea functionalization utilized 700 rpm for varying durations (3-15 hours) [Lit. #4 (new)].
+*   **Vibrational/Shaker Milling:** A vibrational frequency of 710 Hz applied for 2.5 hours to h-BN effectively induced defects and reduced crystallite size [Lit. #4 (previous)]. A high-energy shaker mill (SPEX CertiPrep 8000D) was used to introduce defects within 10-60 minutes [Lit. #1 (new)]. These examples illustrate that different milling apparatuses employ different units for speed/frequency, all directly influencing energy input and thus final BNNS properties.
+
+### 2.3 Ball-to-Material Ratio (BMR) and Ball Characteristics
+
+**Chemical Principles:**
+The ball-to-material ratio (BMR), typically a mass ratio of milling media to powder, directly influences the total kinetic energy transferable and the frequency of effective collisions. A higher BMR generally results in more frequent and powerful impacts and shear forces, crucial for efficient exfoliation and surface activation. Ball characteristics (size, material, quantity) significantly influence milling efficiency and the nature of applied mechanical forces. Larger balls typically deliver higher impact energy for breaking down large particles and delaminating thick layers. Smaller balls offer greater surface area for shear and friction, more effective for fine grinding, defect generation, and promoting chemical reactions. A mix of ball sizes can optimize both impact and shear. The ball material (e.g., stainless steel, zirconia, agate, tungsten carbide) affects wear resistance, potential contamination, and density, influencing energy transfer efficiency and product purity.
+
+**Concrete Experience:**
+*   **BMR:**
+    *   For hydroxyl-functionalized BNNS, a high BMR of approximately 110:1 (110g of balls for 1g h-BN and 4g β-cyclodextrin) was used [Lit. #2 (previous)].
+    *   For h-BN and graphite milling, a BMR of approximately 10.7:1 (32.22g balls for 3g material) was employed [Lit. #4 (previous)].
+    *   Sucrose-assisted ball milling used a 60:1 BMR [Lit. #1 (previous)]. These variations highlight that the optimal BMR is highly system-dependent.
+*   **Ball Characteristics:**
+    *   A mix of agate balls (10.5 mm and 5.5 mm diameters) was employed for OH-BNNS production, leveraging different ball sizes for effective exfoliation [Lit. #2 (previous)].
+    *   Stainless steel balls were used for h-BN and graphite milling [Lit. #4 (previous)], and also for KH550 modification [Lit. #2 (new)].
+    *   Zirconia vial-ball sets were used for defect generation via shaker milling [Lit. #1 (new)].
+    *   An agate jar was specified for urea functionalization via planetary ball milling [Lit. #4 (new)].
+    *   Zirconia balls (10 mm, 5 mm, and 1 mm diameters in a 2:5:3 weight ratio) were used for sucrose-assisted BN milling [Lit. #1 (previous)]. The diverse choice of ball materials and sizes reflects considerations for minimizing contamination, optimizing energy transfer, and achieving specific mechanical actions.
+
+### 2.4 Process Control Agents (PCAs) / Additives
+
+**Chemical Principles:**
+PCAs, or additives, are indispensable for modulating the ball milling environment and profoundly influencing BNNS properties. They serve multiple critical roles:
+1.  **Exfoliation Aid:** Reducing inter-layer friction, acting as "chemical peeling agents" to facilitate layer separation, or preventing re-agglomeration of freshly exfoliated sheets.
+2.  **Dispersants:** Stabilizing exfoliated nanosheets in the milling environment and post-milling.
+3.  **Functionalization Agents:** Directly participating in mechanochemical reactions to graft specific functional groups onto the BNNS surface, enabling tailored surface chemistry.
+4.  **Lubricants:** Minimizing mechanical damage, preventing cold welding, or reducing wear on milling media and vials.
+Strategic selection of PCAs is key to precisely controlling BNNS morphology, lateral size, thickness, and especially surface chemistry.
+
+**Concrete Experience:**
+*   **Exfoliation and Functionalization:**
+    *   β-Cyclodextrin enabled efficient exfoliation and simultaneous grafting of hydroxyl groups [Lit. #2 (previous)].
+    *   Boric acid acted as both a lubricant and a modifier, assisting in exfoliation and functionalizing BNNS with boric acid-based groups (B-OH, -OH) [Lit. #5 (previous)].
+    *   Sucrose acted as a grinding agent and facilitated the introduction of hydroxyl (-OH) groups and N-H bonds [Lit. #1 (previous)].
+    *   Methyltriethoxysilane successfully silylated BN nanoplates during milling [Lit. #4 (previous)].
+    *   KH550 facilitated in-situ silane grafting during milling, leading to higher exfoliation yield and improved dispersion [Lit. #2 (new)].
+    *   Xylose functioned as an auxiliary agent, introducing hydroxyl and amino functional groups for hydrophilic BNNS [Lit. #3 (new)].
+    *   Urea was used as a functionalizing agent to introduce amino groups onto BNNS, requiring a subsequent thermal annealing step [Lit. #4 (new)].
+*   **Enabling Post-Milling Functionalization:** While not a PCA during milling, octadecylamine (ODA) was used to functionalize *defected* h-BN produced by ball milling, demonstrating how milling *enables* subsequent chemical modification by creating reactive sites [Lit. #1 (new)].
+*   **Dispersion and Purification:** After milling with β-cyclodextrin, a sodium hydroxide solution was used to disperse and purify the product [Lit. #2 (previous)]. Deionized water was used to wash milled BNNS to remove dissociative boric acid [Lit. #5 (previous)].
+The literature clearly demonstrates that PCAs are indispensable for optimizing exfoliation, preventing re-agglomeration, and enabling sophisticated one-step functionalization processes.
+
+## 3. Experimental Guidance for Targeted BNNS Properties
+
+### 3.1 Achieving Targeted BNNS Morphology, Lateral Size, and Thickness
+
+**Chemical Principles:**
+Achieving specific BNNS morphology (e.g., preserving platelet-like shapes vs. allowing fragmentation), lateral sizes, and thicknesses through ball milling requires a nuanced balance of mechanical energy input. Higher energy milling (e.g., longer duration, higher speed, higher BMR) typically leads to more extensive exfoliation and reduced thickness, but also increases the tendency for lateral size reduction and morphological changes due to fragmentation. Conversely, lower energy input might yield thicker flakes or incomplete exfoliation, but it may better preserve initial lateral dimensions and platelet-like morphology. The judicious use of chemical additives (PCAs) can significantly influence the outcome, promoting exfoliation while helping maintain or control lateral dimensions by preventing restacking or mediating fracture. Post-milling separation techniques are also crucial for refining the size and thickness distribution and achieving high-quality material.
+
+**Concrete Experience:**
+*   **For Thin Nanosheets (often with reduced lateral size):** A 10-hour ball milling at 600 rpm with β-cyclodextrin produced thin, hydroxyl-functionalized BNNS. Subsequent tip sonication (195 W for 1 hour) and centrifugation (2000 rpm for 30 minutes) were critical post-milling steps to remove unexfoliated and thicker nanosheets, yielding a refined dispersion of BNNS with a narrower size distribution [Lit. #2 (previous)]. This strategy prioritizes thinness, accepting some lateral size reduction for purity.
+*   **For Large Lateral Sizes and High Yield (preserving platelet morphology):** A very long milling duration (48 hours) at a relatively lower speed (200 rpm) with a high concentration of boric acid (4:1 BA:h-BN mass ratio) was effective in exfoliating h-BN into BNNS with "large lateral sizes" and a high yield (~89 wt.%) [Lit. #5 (previous)]. This suggests that a combination of moderate energy input over an extended period with an effective lubricant/functionalizing agent can preserve lateral dimensions and prevent excessive fragmentation, thus maintaining a more desirable platelet morphology.
+*   **For High Nanosheet Yields:** The one-step ball milling with KH550 achieved a high BN nanosheet yield of 73.3% [Lit. #2 (new)].
+*   **For Defect Introduction:** Short milling durations (e.g., 10-60 minutes) in a high-energy shaker mill are sufficient to introduce defects in h-BN, which can then be used for subsequent functionalization [Lit. #1 (new)].
+*   **Post-Milling Size Separation for Refined Control:** Differential centrifugation is highly effective. After milling with boric acid, BNNSs were separated into fractions based on centrifugation speed (3000 rpm to 12000 rpm). This allows for precise isolation of BNNS populations with varying sizes and functionalization levels [Lit. #5 (previous)]. Similar centrifugation steps are used in other methods to purify BNNS [Lit. #2 (previous), Lit. #4 (previous), Lit. #1 (new)].
+
+### 3.2 Tailoring Surface Functionalization Mechanisms
+
+**Chemical Principles:**
+Surface functionalization of BNNS via ball milling relies on the mechanochemical activation of the BN basal planes and edges, creating reactive sites (e.g., defects, dangling bonds, strained bonds) that can chemically interact with specific functionalization agents. The choice of functionalization agent dictates the type of chemical groups introduced onto the BNNS surface, enabling various applications (e.g., improved dispersibility, enhanced compatibility, active sites for catalysis). The efficiency and extent of functionalization are significantly influenced by milling parameters that control surface activation (e.g., rotational speed, duration, BMR) and the concentration and chemical nature of the functionalization agent. The resulting functional groups can be covalent or non-covalent.
+
+**Concrete Experience:**
+*   **Hydroxyl Functionalization:**
+    *   β-Cyclodextrin: Covalent grafting of hydroxyl groups for excellent water dispersibility [Lit. #2 (previous)].
+    *   Sucrose: Introduction of hydroxyl (-OH) groups and N-H bonds for improved compatibility with polymer matrices [Lit. #1 (previous)].
+    *   Boric Acid: Functionalization with boric acid-based groups, including B-OH and hydroxyl (-OH) groups, for enhanced dispersibility and thermal stability [Lit. #5 (previous)].
+    *   Xylose: Introduction of hydroxyl and amino functional groups for hydrophilic BNNS [Lit. #3 (new)].
+    *   Urea: Introduction of hydroxyl groups, along with amino groups, after thermal annealing [Lit. #4 (new)].
+*   **Amino Functionalization:**
+    *   Xylose: Introduces amino groups, making BNNS hydrophilic [Lit. #3 (new)].
+    *   Urea: Introduces amino groups, enabling applications as catalyst supports [Lit. #4 (new)].
+*   **Silylation:**
+    *   Methyltriethoxysilane: Forms oligomeric silsesquioxane groups (Si–C and Si–O–Si bonds) for improved dispersion in organic solvents and enhanced interfacial bonding [Lit. #4 (previous)].
+    *   KH550 (γ-aminopropyl triethoxy silane): Grafting of silane groups (Si-O bonds) for enhanced interfacial compatibility and dispersion [Lit. #2 (new)].
+*   **Defect-Mediated Functionalization:** Ball milling creates defect sites, which can then be reacted with functionalization agents like octadecylamine via Lewis acid-base interactions to enhance solubility and dispersibility [Lit. #1 (new)].
+The key to tailoring functionalization lies in selecting the appropriate PCA that possesses the desired functional groups and optimizing milling parameters (duration, speed, BMR, PCA concentration) to maximize the mechanochemical reaction and grafting efficiency. Characterization techniques like FTIR, XPS, and TGA are crucial for confirming the presence and extent of functionalization.
+
+## 4. Synergistic Approaches and Advanced Considerations
+
+### 4.1 Synergistic Exfoliation and Functionalization
+
+**Chemical Principles:**
+The combination of ball milling with specific chemical additives (PCAs) creates powerful synergistic effects that enhance exfoliation efficiency, control BNNS properties, and enable one-step functionalization. While ball milling provides the necessary mechanical energy for exfoliation and surface activation, chemical agents simultaneously play multifaceted roles: they can reduce interlayer forces, act as lubricants to prevent cold welding and excessive fragmentation, prevent re-agglomeration of exfoliated layers, and directly participate in mechanochemical reactions to graft functional groups. This integrated approach streamlines the production process, potentially reducing costs, improving overall material quality by achieving multiple objectives in a single step, and offering precise control over the final BNNS characteristics.
+
+**Concrete Experience:**
+The provided literature strongly supports the concept of synergistic exfoliation and functionalization:
+*   **β-Cyclodextrin Assistance:** This method is explicitly described as a "one-step environmentally friendly exfoliation and functionalization" [Lit. #2 (previous)]. β-cyclodextrin aids exfoliation by possibly intercalating between layers and simultaneously covalently grafts hydroxyl groups.
+*   **Boric Acid Assistance:** Boric acid serves both as a lubricant, minimizing mechanical damage, and as a modifier, facilitating simultaneous exfoliation and functionalization with boric acid-based and hydroxyl groups [Lit. #5 (previous)].
+*   **Sucrose Assistance:** Sucrose-assisted ball milling efficiently exfoliates BN while introducing beneficial hydroxyl and N-H functional groups onto the BN surface [Lit. #1 (previous)].
+*   **Silane Assistance (Methyltriethoxysilane and KH550):** Both methyltriethoxysilane [Lit. #4 (previous)] and KH550 [Lit. #2 (new)] enable simultaneous size reduction/exfoliation and surface silylation, improving dispersion and interfacial bonding.
+*   **Xylose Assistance:** Xylose acts as an auxiliary agent during ball milling, leading to the formation of hydrophilic BNNS with introduced hydroxyl and amino groups [Lit. #3 (new)].
+*   **Urea Assistance:** Urea assists in the exfoliation and functionalization of h-BN, introducing amino and hydroxyl groups [Lit. #4 (new)].
+These examples clearly illustrate how the chemical action of PCAs works in concert with the mechanical forces of ball milling to achieve efficient, simultaneous exfoliation and precise surface modification.
+
+### 4.2 Optimizing BNNS Quality and Yield
+
+**Chemical Principles:**
+Optimizing BNNS quality (e.g., desired morphology, large lateral size, low thickness, minimal structural damage, and specific functionalization) and maximizing yield requires a comprehensive understanding of how milling parameters interact and the judicious selection of materials and post-processing steps. High energy input is generally necessary for efficient exfoliation, but it must be carefully controlled to prevent over-milling, excessive fragmentation, or unwanted amorphization. The strategic use of process control agents is crucial for preventing re-agglomeration of exfoliated nanosheets and promoting efficient layer separation and desired functionalization. The choice of milling atmosphere (e.g., inert gas to prevent oxidation or reaction with ambient humidity) also plays a significant role in maintaining material purity and properties, especially for reactive materials or extended milling durations. Post-processing steps are often vital for refining the product quality and achieving targeted distributions.
+
+**Concrete Experience:**
+To maximize BNNS yield and maintain high quality, the following experimental considerations have proven effective:
+*   **Balancing Milling Parameters with PCAs:**
+    *   Achieving high yield and desired functionalization requires a careful balance. For instance, 10 hours at 600 rpm with β-cyclodextrin achieved a 60% yield of OH-BNNS [Lit. #2 (previous)]. Alternatively, 48 hours at a lower speed of 200 rpm with a high concentration of boric acid (4:1 BA:h-BN) yielded ~89 wt.% of functionalized BNNS with large lateral sizes [Lit. #5 (previous)]. This demonstrates that high yield and specific morphology are achievable across different parameter sets when suitable PCAs are employed.
+    *   The one-step ball milling with KH550 yielded 73.3% BN nanosheets, significantly higher than physical exfoliation or post-modification [Lit. #2 (new)].
+*   **High Ball-to-Material Ratio (BMR):** A high BMR provides ample energy for exfoliation. A BMR of ~110:1 (balls to h-BN + β-cyclodextrin) contributed to successful exfoliation and functionalization [Lit. #2 (previous)], highlighting the importance of sufficient mechanical energy input.
+*   **Post-Milling Refining Techniques:** After ball milling, a critical step for quality control and achieving targeted properties is post-processing.
+    *   **Centrifugation and Sonication:** Utilizing tip sonication followed by centrifugation (e.g., 2000 rpm for 30 minutes) is effective in removing unexfoliated and thicker nanosheets, refining the BNNS dispersion for thinner and more uniform nanosheets [Lit. #2 (previous), Lit. #4 (previous)].
+    *   **Gradient Centrifugation:** This advanced technique allows for the separation of BNNS based on subtle differences in size and functionalization levels after initial milling. By centrifuging at increasing speeds (3000 to 12000 rpm), different fractions of BNNS with varying properties can be collected, providing fine-tuned control over the final product quality [Lit. #5 (previous)].
+*   **Minimizing Contamination:** Operating in an inert atmosphere (e.g., nitrogen or argon gas) is crucial to prevent oxidation or other undesired side reactions during milling, especially for sensitive precursors or long durations [Lit. #3 (previous), Lit. #5 (previous)]. Selecting appropriate ball and vial materials (e.g., zirconia, agate, stainless steel with consideration for potential iron contamination) helps minimize contamination from the milling media, critical during long milling durations or high BMRs [Lit. #2 (previous), Lit. #3 (previous), Lit. #1 (new), Lit. #4 (new)].
+
+In conclusion, the ball-milling process for BNNS is highly tunable, allowing for the precise control of morphology, lateral size, thickness, and surface chemistry through careful parameter selection, strategic use of process control agents, and effective post-milling purification and separation techniques.
+
+==================================================
